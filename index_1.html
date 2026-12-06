@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marvin Chery | IT Portfolio</title>
+<meta name="description" content="Marvin Chery, IT Field Technician supporting 125+ restaurant locations. Projects in network infrastructure, endpoint management, zero-touch provisioning, and security.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marvin Chery | IT Portfolio">
+<meta property="og:description" content="IT Field Technician: network infrastructure, endpoint management, and security across 125+ locations.">
+<meta property="og:url" content="https://marv1999.github.io">
+<meta property="og:image" content="https://marv1999.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Marvin Chery | IT Portfolio">
+<meta name="twitter:description" content="IT Field Technician: network infrastructure, endpoint management, and security across 125+ locations.">
+<meta name="twitter:image" content="https://marv1999.github.io/og-image.png">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #0D1117;
+    --bg2:       #161B22;
+    --bg3:       #21262D;
+    --border:    #30363D;
+    --accent:    #58A6FF;
+    --accent2:   #3FB950;
+    --text:      #E6EDF3;
+    --text2:     #8B949E;
+    --text3:     #6E7681;
+    --mono:      'JetBrains Mono', monospace;
+    --sans:      'Inter', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(13,17,23,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5%;
+  }
+
+  .nav-brand {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    color: var(--text2);
+    text-decoration: none;
+    transition: color 0.2s;
+    font-family: var(--mono);
+  }
+
+  .nav-links a:hover { color: var(--text); }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 5%;
+    padding-top: 56px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 60px 60px;
+    opacity: 0.15;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+  }
+
+  .hero-content { position: relative; max-width: 820px; margin: 0 auto; text-align: center; }
+
+  .hero-eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent2);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .hero-eyebrow::before {
+    display: none;
+  }
+
+
+  .hero-name {
+    font-family: var(--mono);
+    font-size: clamp(36px, 6vw, 68px);
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .hero-name span { color: var(--accent); }
+
+  .hero-title {
+    font-family: var(--mono);
+    font-size: clamp(15px, 2.2vw, 22px);
+    color: var(--text2);
+    font-weight: 400;
+    margin-bottom: 28px;
+    min-height: 1.5em;
+  }
+
+  .cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1em;
+    background: var(--accent);
+    vertical-align: text-bottom;
+    margin-left: 2px;
+    animation: blink 1s step-end infinite;
+  }
+
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .hero-desc {
+    font-size: 16px;
+    color: var(--text2);
+    max-width: 580px;
+    line-height: 1.75;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 44px;
+    justify-content: center;
+  }
+
+  .badge {
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 5px 12px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--text2);
+    letter-spacing: 0.04em;
+    background: var(--bg2);
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn-primary {
+    font-family: var(--mono);
+    font-size: 13px;
+    padding: 11px 24px;
+    background: var(--accent);
+    color: var(--bg);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s;
+  }
+
+  .btn-primary:hover { opacity: 0.85; }
+
+  .btn-secondary {
+    font-family: var(--mono);
+    font-size: 13px;
+    padding: 11px 24px;
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s;
+  }
+
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ── SECTIONS ── */
+  section { padding: 96px 5%; }
+  .section-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 48px;
+    letter-spacing: -0.01em;
+  }
+
+  /* ── SKILLS ── */
+  #skills { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+
+  .skill-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    transition: border-color 0.2s;
+  }
+
+  .skill-card:hover { border-color: var(--accent); }
+
+  .skill-card-title {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .skill-list { list-style: none; }
+
+  .skill-list li {
+    font-size: 13px;
+    color: var(--text2);
+    padding: 4px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .skill-list li::before {
+    content: '›';
+    color: var(--accent2);
+    font-family: var(--mono);
+  }
+
+  /* ── PROJECTS ── */
+  #projects { background: var(--bg); }
+
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+
+  .filter-btn {
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 6px 16px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: transparent;
+    color: var(--text2);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .filter-btn:hover, .filter-btn.active {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: rgba(88,166,255,0.08);
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+  }
+
+  .project-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+    cursor: pointer;
+  }
+
+  .project-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  .project-card.hidden { display: none; }
+
+  .card-header {
+    padding: 22px 24px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .card-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text3);
+    margin-bottom: 6px;
+  }
+
+  .card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.35;
+  }
+
+  .card-category {
+    font-family: var(--mono);
+    font-size: 10px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .cat-infra    { background: rgba(88,166,255,0.12); color: #58A6FF; border: 1px solid rgba(88,166,255,0.25); }
+  .cat-deploy   { background: rgba(63,185,80,0.12);  color: #3FB950; border: 1px solid rgba(63,185,80,0.25); }
+  .cat-process  { background: rgba(210,153,34,0.12); color: #D2A21E; border: 1px solid rgba(210,153,34,0.25); }
+  .cat-security { background: rgba(248,81,73,0.12);  color: #F85149; border: 1px solid rgba(248,81,73,0.25); }
+  .cat-cross    { background: rgba(188,140,255,0.12);color: #BC8CFF; border: 1px solid rgba(188,140,255,0.25); }
+
+  .card-body { padding: 18px 24px; }
+
+  .card-problem {
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+
+  .card-expand {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s;
+  }
+
+  .card-expand:hover { gap: 10px; }
+
+  .btn-proof {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 6px 14px;
+    background: rgba(88,166,255,0.08);
+    border: 1px solid rgba(88,166,255,0.3);
+    border-radius: 4px;
+    color: var(--accent);
+    text-decoration: none;
+    margin-top: 16px;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .btn-proof:hover {
+    background: rgba(88,166,255,0.16);
+    border-color: var(--accent);
+  }
+
+  .card-details {
+    display: none;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+
+  .card-details.open { display: block; }
+
+  .detail-section { margin-bottom: 18px; }
+
+  .detail-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .detail-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .detail-list li {
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.55;
+    padding-left: 16px;
+    position: relative;
+  }
+
+  .detail-list li::before {
+    content: '›';
+    position: absolute;
+    left: 0;
+    color: var(--text3);
+    font-family: var(--mono);
+  }
+
+  .detail-text {
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.65;
+  }
+
+  .detail-text.outcome { color: var(--accent2); }
+
+  .card-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  .tool-tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    padding: 3px 9px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--text3);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--bg2);
+    border-top: 1px solid var(--border);
+    padding: 40px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-name {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--text2);
+  }
+
+  .footer-note {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text3);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    nav { padding: 0 4%; }
+    .nav-links { gap: 16px; }
+    section { padding: 64px 4%; }
+    .projects-grid { grid-template-columns: 1fr; }
+    footer { flex-direction: column; align-items: flex-start; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cursor { animation: none; }
+    * { transition: none !important; }
+  }
+
+  .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .edu-card { background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 22px; }
+  .edu-title { font-weight: 600; font-size: 15px; color: var(--text); margin-bottom: 6px; }
+  .edu-sub { font-size: 13px; color: var(--text2); margin-bottom: 10px; }
+  .edu-date { font-family: var(--mono); font-size: 11px; color: var(--accent); }
+  .footer-links { display: flex; gap: 20px; }
+  .footer-links a { font-family: var(--mono); font-size: 12px; color: var(--text2); text-decoration: none; }
+  .footer-links a:hover { color: var(--accent); }
+  .diagram { width: 100%; max-width: 440px; height: auto; display: block; margin-top: 4px; }
+  .d-line { fill: none; stroke: var(--text3); stroke-width: 1.5; }
+  .d-dash { stroke-dasharray: 4 4; }
+  .d-group { fill: none; stroke: var(--border); stroke-dasharray: 4 3; }
+  .d-box { fill: var(--bg2); stroke: var(--border); }
+  .d-fw { stroke: var(--accent); }
+  .d-seg { fill: var(--bg); }
+  .d-title { fill: var(--text); font: 600 11.5px 'Inter', sans-serif; }
+  .d-sub { fill: var(--text2); font: 400 9.5px 'Inter', sans-serif; }
+  .d-seglabel { fill: var(--text2); font: 400 10.5px 'Inter', sans-serif; }
+  .d-cap { fill: var(--text3); font: italic 9.5px 'Inter', sans-serif; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <ul class="nav-links">
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#recognition">recognition</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#education">education</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">IT Field Technician</div>
+    <h1 class="hero-name">Marvin<br><span>Chery</span></h1>
+    <div class="hero-title" id="typed-title"><span class="cursor"></span></div>
+    <p class="hero-desc">
+      IT Field Technician at Just Salad, supporting a 125+ location restaurant chain across network infrastructure, endpoint management, and new store deployments. Specializes in building zero touch device provisioning pipelines, standardizing field processes, and creating documentation that scales across multiple teams. The core environment spans Cisco Meraki, Datto RMM, Verkada, and Toast POS across corporate and store level infrastructure.
+    </p>
+    <div class="hero-badges">
+      <span class="badge">ISC2 Certified in Cybersecurity</span>
+      <span class="badge">B.S. Computer Security Systems</span>
+      <span class="badge">M.S. Information Security, NJIT (2028)</span>
+      <span class="badge">Network+ In Progress</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">Projects</a>
+      <a href="#skills" class="btn-secondary">Skills & Stack</a>
+      <a href="#recognition" class="btn-secondary">By the Numbers</a>
+      <a href="Marvin_Chery_Resume.pdf" class="btn-secondary" target="_blank">Resume</a>
+      <a href="mailto:Cherym22@gmail.com" class="btn-secondary">Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">Stack</div>
+  <h2 class="section-title">Tools & Technologies</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-card-title">MDM / Endpoint</div>
+      <ul class="skill-list">
+        <li>Microsoft Entra ID</li>
+        <li>Datto RMM</li>
+        <li>Iru (iPad MDM)</li>
+        <li>macOS Fleet Management</li>
+        <li>Google Workspace Admin</li>
+        <li>Active Directory</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Networking</div>
+      <ul class="skill-list">
+        <li>Cisco Meraki (FW/SW/AP)</li>
+        <li>VLANs & Firewall Rules</li>
+        <li>WAN / ISP Config</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Identity & Cloud</div>
+      <ul class="skill-list">
+        <li>Microsoft Entra ID</li>
+        <li>Google Workspace</li>
+        <li>Apple Business Manager</li>
+        <li>Microsoft 365</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Security</div>
+      <ul class="skill-list">
+        <li>Verkada</li>
+        <li>MFA Deployment</li>
+        <li>Cybersecurity & Policy</li>
+        <li>ISC2 CC Certified</li>
+        <li>NIST / CISA Frameworks</li>
+        <li>Email Security</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">POS / Operations</div>
+      <ul class="skill-list">
+        <li>Toast POS Support</li>
+        <li>Toast KDS Deployment</li>
+        <li>New Store IT Deployments</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Scripting & Tools</div>
+      <ul class="skill-list">
+        <li>PowerShell</li>
+        <li>C/C++</li>
+        <li>Apple Configurator</li>
+        <li>Meraki Systems Manager</li>
+        <li>FreshService</li>
+        <li>ServiceNow</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section id="recognition" style="background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="section-label">Recognition</div>
+  <h2 class="section-title">By the Numbers & Manager Feedback</h2>
+
+  <!-- Stats -->
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 64px;">
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 28px 24px; text-align: center;">
+      <div style="font-family: var(--mono); font-size: 36px; font-weight: 700; color: var(--accent); margin-bottom: 8px;">750+</div>
+      <div style="font-size: 13px; color: var(--text2); line-height: 1.5;">Support tickets handled in 2025 with under 1 hour average response time</div>
+    </div>
+
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 28px 24px; text-align: center;">
+      <div style="font-family: var(--mono); font-size: 36px; font-weight: 700; color: var(--accent); margin-bottom: 8px;">125+</div>
+      <div style="font-size: 13px; color: var(--text2); line-height: 1.5;">Locations supported at Just Salad</div>
+    </div>
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 28px 24px; text-align: center;">
+      <div style="font-family: var(--mono); font-size: 36px; font-weight: 700; color: var(--accent); margin-bottom: 8px;">4 yrs</div>
+      <div style="font-size: 13px; color: var(--text2); line-height: 1.5;">Hands-on IT experience across multiple roles and industries</div>
+    </div>
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 28px 24px; text-align: center;">
+      <div style="font-family: var(--mono); font-size: 36px; font-weight: 700; color: var(--accent); margin-bottom: 8px;">4/5</div>
+      <div style="font-size: 13px; color: var(--text2); line-height: 1.5;">Average performance rating across all categories in 2025 annual review</div>
+    </div>
+  </div>
+
+  <!-- Quotes -->
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; padding: 28px;">
+      <p style="font-size: 14px; color: var(--text2); line-height: 1.75; margin-bottom: 20px; font-style: italic;">"His ability to multitask on multiple projects at once and meet deadlines has truly impacted the field technician team in a positive way."</p>
+      <div style="font-family: var(--mono); font-size: 11px; color: var(--text3);">Supervisor, 2025 Annual Review</div>
+    </div>
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; padding: 28px;">
+      <p style="font-size: 14px; color: var(--text2); line-height: 1.75; margin-bottom: 20px; font-style: italic;">"The projects that Marvin focused on for this year were in tandem with IT Services and Cybersecurity, and Marvin managed those IT projects along with the new store installations."</p>
+      <div style="font-family: var(--mono); font-size: 11px; color: var(--text3);">Supervisor, 2025 Annual Review</div>
+    </div>
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; padding: 28px;">
+      <p style="font-size: 14px; color: var(--text2); line-height: 1.75; margin-bottom: 20px; font-style: italic;">"He remained calm and focused on one task at a time, paying attention to detail. He is able to identify mission critical tasks and prioritize accordingly."</p>
+      <div style="font-family: var(--mono); font-size: 11px; color: var(--text3);">Supervisor, 2025 Annual Review</div>
+    </div>
+    <div style="background: var(--bg3); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; padding: 28px;">
+      <p style="font-size: 14px; color: var(--text2); line-height: 1.75; margin-bottom: 20px; font-style: italic;">"Marvin truly cares about the customer experience just as much as the internal operations technology experience and does not miss an opportunity to train anyone internally on tech related items."</p>
+      <div style="font-family: var(--mono); font-size: 11px; color: var(--text3);">Supervisor, 2025 Annual Review</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">Work</div>
+  <h2 class="section-title">Projects & Process Improvements</h2>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="deploy">Deployments & Migrations</button>
+    <button class="filter-btn" data-filter="infra">Infrastructure / Networking</button>
+    <button class="filter-btn" data-filter="process">Processes & Documentation</button>
+    <button class="filter-btn" data-filter="security">Security & Compliance</button>
+  </div>
+
+  <div class="projects-grid" id="projects-grid"></div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-label">Credentials</div>
+  <h2 class="section-title">Education & Certifications</h2>
+  <div class="edu-grid">
+    <div class="edu-card"><div class="edu-title">B.S. Computer Security Systems</div><div class="edu-sub">Farmingdale State College</div><div class="edu-date">Jan 2024</div></div>
+    <div class="edu-card"><div class="edu-title">M.S. Information Security</div><div class="edu-sub">New Jersey Institute of Technology</div><div class="edu-date">Expected June 2028</div></div>
+    <div class="edu-card"><div class="edu-title">ISC2 Certified in Cybersecurity</div><div class="edu-sub">ISC2</div><div class="edu-date">Jan 2023</div></div>
+    <div class="edu-card"><div class="edu-title">Foundations of Cybersecurity</div><div class="edu-sub">Google</div><div class="edu-date">Apr 2024</div></div>
+    <div class="edu-card"><div class="edu-title">Google IT Support Certificate</div><div class="edu-sub">Google</div><div class="edu-date">Jul 2025</div></div>
+    <div class="edu-card"><div class="edu-title">CompTIA Network+</div><div class="edu-sub">CompTIA</div><div class="edu-date">In progress</div></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-name">Marvin Chery, IT Field Technician, New York NY</span>
+  <span class="footer-links"><a href="mailto:Cherym22@gmail.com">Email</a><a href="Marvin_Chery_Resume.pdf" target="_blank">Resume</a></span>
+  <span class="footer-note">Last updated: December 2026</span>
+</footer>
+
+<script>
+  // ── TYPED HERO ──
+  const phrases = [
+    "Endpoint Management & MDM",
+    "Network Infrastructure",
+    "Zero-Touch Provisioning",
+    "New Store Deployments",
+    "IT Process Documentation"
+  ];
+  let pi = 0, ci = 0, deleting = false;
+  const el = document.getElementById('typed-title');
+
+  function type() {
+    const phrase = phrases[pi];
+    if (!deleting) {
+      ci++;
+      el.innerHTML = phrase.slice(0, ci) + '<span class="cursor"></span>';
+      if (ci === phrase.length) { deleting = true; setTimeout(type, 1800); return; }
+    } else {
+      ci--;
+      el.innerHTML = phrase.slice(0, ci) + '<span class="cursor"></span>';
+      if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
+    }
+    setTimeout(type, deleting ? 40 : 65);
+  }
+  type();
+
+  // ── PROJECT DATA ──
+  const projects = [
+    {
+      filter: "infra",
+      category: "Infrastructure / Networking", catClass: "cat-infra",
+      title: "Store Network Reference & Infrastructure Standard",
+      problem: "With 125+ locations running on a consistent network stack, the team needed a single authoritative reference covering VLAN layout, IP scheme, switch port assignments, and firewall rules, rather than relying on the dashboard or institutional knowledge.",
+      actions: [
+        "Documented full standard 48-port store stack: Cisco MX67 firewall, MS130-48P switch, MR44 access point",
+        "Defined IP addressing scheme: 10.{store number}.{vlan id}.0/24",
+        "Mapped all 8 VLANs with purpose, subnet, and DHCP lease times across Store, Toast POS, Voice, Verkada, Signage, Kitchen IoT, Staff WiFi, and Guest WiFi",
+        "Documented full 48-port switch layout with port names, VLAN assignments and patch panel cross-connect mapping"
+      ],
+      outcome: "Single reference now covers everything a field tech needs to deploy, troubleshoot, or audit any store network across 125+ locations. Reduces dashboard dependency and accelerates new tech onboarding.",
+      tools: ["Cisco Meraki MX67", "MS130-48P", "MR44", "VLANs"],
+      diagram: true,
+      proof: "https://marv1999.github.io/proof_store_network_reference.pdf"
+    },
+    {
+      filter: "deploy",
+      category: "Deployments & Migrations", catClass: "cat-deploy",
+      title: "Datto RMM Automation & Improvement Roadmap",
+      problem: "Datto RMM was being underutilized across corporate and store endpoints. Many repetitive tasks were still being handled manually. I built out a structured roadmap to systematically introduce automation, monitoring, and standardization across the fleet.",
+      actions: [
+        "Created a prioritized improvement roadmap spanning Security, Patch Management, Monitoring, Device Management, Automation, and Reporting",
+        "Deployed disk space monitoring with alerts and store PC bi-weekly reboot jobs across store devices",
+        "Built and deployed automated printer installation as an initial job targeting corporate and C-level devices",
+        "Deployed Datto Endpoint Backup Agent v2 jobs for both corporate and C-level device tiers",
+        "Created wallpaper and lock screen standardization jobs for Windows devices across corporate and store locations",
+        "Built power settings, admin user creation, and periodic maintenance jobs to standardize device configuration",
+        "Deployed uninstaller jobs for NinjaRMM, TeamViewer, and Bitdefender during the RMM migration cleanup",
+        "Proposed a corporate device reboot cadence job to apply updates consistently every three weeks (pending rollout)"
+      ],
+      outcome: "Over 10 automation jobs built and deployed across corporate and store device tiers. Reduced manual intervention for routine tasks, standardized device configuration at scale, and laid the foundation for a fully automated endpoint management workflow.",
+      tools: ["Datto RMM", "PowerShell", "Windows", "macOS", "FreshService"],
+      proof: null
+    },
+    {
+      filter: "deploy",
+      category: "Deployments & Migrations", catClass: "cat-deploy",
+      title: "RTL / Timeclock iPad Network Migration & MDM Enrollment",
+      problem: "Migrating store iPads to the new Meraki-managed network required coordinating across Apple Configurator, ABM, and Meraki Systems Manager, a process with enough moving parts that it needed a single, reliable reference.",
+      actions: [
+        "Documented 4-phase workflow: iPad setup, Apple Configurator supervision, Meraki enrollment, and ABM ADE assignment",
+        "Specified JS SSID credentials, Apple ID source, and setup prompts to skip",
+        "Defined supervision config in Apple Configurator: Manual Configuration, supervised, allow pairing",
+        "Covered manual Meraki enrollment via enroll.meraki.com, profile install, and trust prompt",
+        "Included ADE confirmation steps in ABM and Meraki Systems Manager tag application"
+      ],
+      outcome: "Full iPad migration can be executed by any tech. Correct network targeting (RTL vs Timeclock) is explicitly documented, preventing mis-enrollment. ADE confirmation ensures devices are fully managed post-setup.",
+      tools: ["Apple Configurator", "Apple Business Manager", "Meraki Systems Manager", "iOS", "ADE"],
+      proof: "https://marv1999.github.io/proof_ipad_network_migration.pdf"
+    },
+    {
+      filter: "security",
+      category: "Security & Compliance", catClass: "cat-security",
+      title: "Datto RMM Failed Login Monitoring",
+      problem: "Failed login attempts on corporate endpoints had no centralized visibility. This project builds monitoring inside Datto RMM so repeated failed sign-ins surface as alerts instead of going unnoticed.",
+      actions: [
+        "Built a Datto RMM monitor for Windows failed logons using Event ID 4625, now working",
+        "Started a matching macOS monitor based on the unified log, currently in progress and pending retest"
+      ],
+      outcome: "Windows failed-login monitoring is working. The macOS monitor is in progress and will be rolled out once retesting passes.",
+      tools: ["Datto RMM", "Windows Event Log", "macOS Unified Log"],
+      proof: null
+    },
+    {
+      filter: "deploy",
+      category: "Deployments & Migrations", catClass: "cat-deploy",
+      title: "Windows Autopilot Deployment Pipeline",
+      problem: "Evaluated the feasibility of a zero-touch provisioning workflow for the team. The goal was to determine whether devices could be pre-configured and shipped directly to any of our corporate users or store locations without requiring on-site setup from a tech.",
+      actions: [
+        "Tested full Autopilot pre-provisioning pipeline using Intune, Entra ID, and Datto RMM to evaluate feasibility for the team",
+        "Created corporate and store Entra security groups with scoped policies as part of the test environment",
+        "Packaged Datto RMM as Win32 app and configured Enrollment Status Page to validate the deployment flow",
+        "Disabled Windows Hello via policy and added company branding to Entra during testing",
+        "Ran pre-provisioning on Dell OptiPlex Micro 7010, completed in ~2 minutes"
+      ],
+      outcome: "Proof of concept completed and presented internally. Zero-touch provisioning proved technically viable, but it was not adopted because of the licensing cost alongside Google Workspace. Alternatives were documented for leadership.",
+      tools: ["Microsoft Intune", "Entra ID", "Datto RMM", "Windows Autopilot", "Dell OptiPlex 7010"],
+      proof: "https://marv1999.github.io/proof_autopilot_imaging_manual.pdf"
+    },
+    {
+      filter: "deploy",
+      category: "Deployments & Migrations", catClass: "cat-deploy",
+      title: "Autopilot Imaging: Start to Finish Manual",
+      problem: "With Autopilot testing underway, the team needed a clear field reference to execute enrollments consistently. This guide documents the full imaging process from hardware hash collection to verified enrollment.",
+      actions: [
+        "Documented 7-step process: hardware hash collection via PowerShell, Intune CSV import, Entra group assignment, sysprep to OOBE, pre-provisioning, user sign-in, and verification",
+        "Included exact PowerShell commands for Get-WindowsAutopilotInfo with execution policy override",
+        "Specified pre-provisioning trigger (Win key x5 at OOBE), wired Ethernet requirement, and reseal step",
+        "Added verification checklist: Datto agent path, device presence in Datto, Intune, and Entra"
+      ],
+      outcome: "Any tech can execute a full Autopilot enrollment independently. Eliminates missed steps that caused enrollment failures. Serves as the field reference for all new corporate device deployments.",
+      tools: ["Microsoft Intune", "Entra ID", "Windows Autopilot", "Datto RMM", "PowerShell"],
+      proof: "https://marv1999.github.io/proof_autopilot_imaging_manual.pdf"
+    },
+    {
+      filter: "deploy",
+      category: "Deployments & Migrations", catClass: "cat-deploy",
+      title: "User Migration & Device Onboarding Process",
+      problem: "Device migrations were being handled differently by each tech, creating inconsistencies in how users were transitioned to new hardware. This guide standardized the full process from deprovisioning to day-one readiness.",
+      actions: [
+        "Documented end-to-end user migration workflow covering deprovisioning and new device setup",
+        "Defined device naming convention and domain join procedure",
+        "Standardized JS Admin profile creation and application install checklist",
+        "Included OneDrive sync, Chrome bookmark import, and final user sign-off steps",
+        "Added MDM unenrollment and Active Directory removal as part of deprovisioning"
+      ],
+      outcome: "Reduced variability in device migrations across the team. New techs can execute migrations independently. Data loss incidents from skipped backups eliminated.",
+      tools: ["Microsoft Intune", "OneDrive", "Active Directory", "Google Chrome", "Datto RMM"],
+      proof: "https://marv1999.github.io/proof_user_migration_guide.pdf"
+    },
+    {
+      filter: "infra",
+      category: "Infrastructure / Networking", catClass: "cat-infra",
+      title: "PC Reboot & Patch Management Strategy",
+      problem: "Endpoint patching was uncoordinated across office, remote, and executive devices. This project established a structured cadence that ensured consistent coverage without disrupting day-to-day operations.",
+      actions: [
+        "Designed bi-weekly patch cadence: Tuesday nights for office, Thursday nights for remote",
+        "Built department targeting via User-Defined Fields in Datto RMM",
+        "Coordinated with office users to ensure devices remained on during patch windows, with scripts configured to run automatically upon next login if a device was offline",
+        "Established manual coordination process for C-suite devices"
+      ],
+      outcome: "Structured patch cadence defined across office, remote, and executive device tiers, with department targeting in place. C-suite disruption minimized.",
+      tools: ["Datto RMM", "Windows Update", "UDF Targeting"],
+      proof: null
+    },
+    {
+      filter: "infra",
+      category: "Infrastructure / Networking", catClass: "cat-infra",
+      title: "Meraki MX WAN Configuration: Static IP Setup",
+      problem: "WAN configuration during new store installs and ISP changes had no documented procedure. This guide captures the exact steps for primary and backup WAN setup on the Meraki MX to keep go-lives on schedule.",
+      actions: [
+        "Documented WAN 1 (primary) config: switching from DHCP to Manual IPv4, entering static IP, subnet, gateway, and DNS from ISP reference sheet",
+        "Documented WAN 2 (backup) config: Manual DHCP, static IP, subnet convention (.0), gateway convention (.1)"
+      ],
+      outcome: "Techs have a repeatable reference for WAN setup at any store install or ISP change. Eliminates guesswork on subnet/gateway conventions during time-sensitive go-lives.",
+      tools: ["Cisco Meraki MX", "Meraki Dashboard", "Static IP", "ISP Configuration"],
+      proof: "https://marv1999.github.io/proof_meraki_wan_config.pdf"
+    },
+    {
+      filter: "security",
+      category: "Security & Compliance", catClass: "cat-security",
+      title: "Security Awareness Training: Corporate Question Bank",
+      problem: "Corporate staff needed a structured way to test and reinforce security knowledge. This project involved researching and building a scenario-based question bank across five key security domains for use in awareness training.",
+      actions: [
+        "Built corporate security awareness question bank covering 5 domains",
+        "Domains: Phishing & Social Engineering, Password Security, Data Security & Handling, Physical Security, and Google Workspace",
+        "Drafted scenario-based questions for each domain with supporting research notes",
+        "Identified coverage gaps including smishing, vishing, MFA, tailgating, and Google Drive misuse"
+      ],
+      outcome: "Completed question bank delivered and ready for training rollout. Domain coverage mapped and designed to be expanded quarterly as threat landscape evolves.",
+      tools: ["Google Workspace", "NIST / CISA Frameworks", "Security Awareness Best Practices"],
+      proof: "https://marv1999.github.io/proof_security_awareness_training.pdf"
+    },
+    {
+      filter: "process",
+      category: "Processes & Documentation", catClass: "cat-process",
+      title: "Toast POS Card Reader Troubleshooting Guide",
+      problem: "Card reader issues at the register create immediate revenue impact. This guide was built to empower store staff to diagnose and resolve common failures on their own before escalating to IT.",
+      actions: [
+        "Built troubleshooting guide covering the most common card reader failure modes",
+        "Documented initial diagnostic checks: power, connection, card processing errors, physical damage",
+        "Defined step-by-step resolution: terminal reboot, reader reboot, cable inspection, software update",
+        "Established escalation protocol with ticket requirements (store #, register #, photo) and 24/7 Toast support contact"
+      ],
+      outcome: "Store staff resolve common card reader issues independently before escalating. Reduced IT ticket volume for basic POS hardware issues. Faster resolution during peak service hours.",
+      tools: ["Toast POS", "Toast Credit Card Readers", "Support Ticketing"],
+      proof: "https://marv1999.github.io/proof_card_reader_troubleshooting.pdf"
+    },
+    {
+      filter: "process",
+      category: "Processes & Documentation", catClass: "cat-process",
+      title: "Verkada Footage Archiving & Download Guide",
+      problem: "When incidents occur, footage needs to be preserved quickly before it expires. This guide was created so store managers can archive and download Verkada clips on their own without needing to contact IT.",
+      actions: [
+        "Documented two archiving methods: Verkada Command web portal and Verkada mobile app",
+        "Covered full workflow: login, camera selection, archive tab, clip config, notes, and Create Archive",
+        "Included footage download steps with icon identification for desktop and mobile",
+        "Written for non-technical end users so store managers can execute independently"
+      ],
+      outcome: "Store managers archive and download footage without IT involvement. Reduces time-sensitive escalations when incident footage needs to be preserved quickly.",
+      tools: ["Verkada Command", "Verkada Mobile App", "Cloud Archive"],
+      proof: "https://marv1999.github.io/proof_verkada_archiving_guide.pdf"
+    },
+    {
+      filter: "process",
+      category: "Processes & Documentation", catClass: "cat-process",
+      title: "Samsung QM Series Menu Board Power Schedule Config",
+      problem: "Menu board displays across locations were running 24/7 with no automated schedule. This guide documents how to configure on/off timers on Samsung QM series displays so they operate only during business hours.",
+      actions: [
+        "Documented configuration for Samsung QB55B and QM55C display models",
+        "Defined Power Control settings: Auto Power On off, Max Power Saving off, Standby Control off, Power Button set to Power On Only",
+        "Included internal clock setup requirement and Harmony CMS note"
+      ],
+      outcome: "Displays now operate only during business hours without manual intervention. Extended hardware lifespan and reduced energy consumption across restaurant locations.",
+      tools: ["Samsung QM Series", "Harmony CMS", "Display Firmware"],
+      proof: "https://marv1999.github.io/proof_samsung_display_config.pdf"
+    }
+  ];
+
+  // ── RENDER PROJECTS ──
+  const grid = document.getElementById('projects-grid');
+
+  projects.forEach((p, i) => {
+    const card = document.createElement('div');
+    card.className = 'project-card';
+    card.dataset.filter = p.filter;
+
+    const toolTags = p.tools.map(t => `<span class="tool-tag">${t}</span>`).join('');
+    const actionItems = p.actions.map(a => `<li>${a}</li>`).join('');
+    const diagramHtml = p.diagram ? `<div class="detail-section"><div class="detail-label">Architecture (sanitized)</div><svg class="diagram" viewBox="0 0 400 404" role="img" aria-label="Standard store network: dual ISP uplinks into a Meraki MX firewall, a 48-port MS switch, an MR access point, and isolated network segments"><polyline class="d-line" points="105,46 105,62 200,62 200,78"/><polyline class="d-line d-dash" points="295,46 295,62 200,62"/><polyline class="d-line" points="200,122 200,137 120,137 120,152"/><polyline class="d-line" points="220,174 250,174"/><polyline class="d-line" points="120,196 120,224"/><rect class="d-group" x="10" y="224" width="380" height="170" rx="8"/><text class="d-cap" x="22" y="241">Segmented networks, isolated at the firewall</text><rect class="d-box d-isp" x="20" y="8" width="170" height="38" rx="6"/><text class="d-title" x="105" y="24" text-anchor="middle">Primary ISP</text><text class="d-sub" x="105" y="39" text-anchor="middle">WAN 1</text><rect class="d-box d-isp" x="210" y="8" width="170" height="38" rx="6"/><text class="d-title" x="295" y="24" text-anchor="middle">Backup ISP</text><text class="d-sub" x="295" y="39" text-anchor="middle">WAN 2 failover</text><rect class="d-box d-fw" x="100" y="78" width="200" height="44" rx="6"/><text class="d-title" x="200" y="96" text-anchor="middle">MX67 Firewall</text><text class="d-sub" x="200" y="111" text-anchor="middle">Gateway, DHCP, isolation</text><rect class="d-box d-sw" x="20" y="152" width="200" height="44" rx="6"/><text class="d-title" x="120" y="170" text-anchor="middle">MS130-48P Switch</text><text class="d-sub" x="120" y="185" text-anchor="middle">48-port PoE</text><rect class="d-box d-ap" x="250" y="152" width="130" height="44" rx="6"/><text class="d-title" x="315" y="170" text-anchor="middle">MR44 Access Point</text><text class="d-sub" x="315" y="185" text-anchor="middle">Staff + Guest WiFi</text><rect class="d-box d-seg" x="22" y="250" width="172" height="28" rx="5"/><text class="d-seglabel" x="108" y="268" text-anchor="middle">POS terminals + printers</text><rect class="d-box d-seg" x="206" y="250" width="172" height="28" rx="5"/><text class="d-seglabel" x="292" y="268" text-anchor="middle">VoIP phones</text><rect class="d-box d-seg" x="22" y="286" width="172" height="28" rx="5"/><text class="d-seglabel" x="108" y="304" text-anchor="middle">Security cameras</text><rect class="d-box d-seg" x="206" y="286" width="172" height="28" rx="5"/><text class="d-seglabel" x="292" y="304" text-anchor="middle">Menu boards</text><rect class="d-box d-seg" x="22" y="322" width="172" height="28" rx="5"/><text class="d-seglabel" x="108" y="340" text-anchor="middle">Kitchen IoT</text><rect class="d-box d-seg" x="206" y="322" width="172" height="28" rx="5"/><text class="d-seglabel" x="292" y="340" text-anchor="middle">Store PCs + printers</text><rect class="d-box d-seg" x="22" y="358" width="172" height="28" rx="5"/><text class="d-seglabel" x="108" y="376" text-anchor="middle">Staff WiFi</text><rect class="d-box d-seg" x="206" y="358" width="172" height="28" rx="5"/><text class="d-seglabel" x="292" y="376" text-anchor="middle">Guest WiFi (internet only)</text></svg></div>` : '';
+    const proofBtn = p.proof ? `<a class="btn-proof" href="${p.proof}" target="_blank">↗ View Documentation</a>` : '';
+
+    card.innerHTML = `
+      <div class="card-header">
+        <div>
+          <div class="card-num">${String(i + 1).padStart(2, '0')}</div>
+          <div class="card-title">${p.title}</div>
+        </div>
+        <span class="card-category ${p.catClass}">${p.category}</span>
+      </div>
+      <div class="card-body">
+        <p class="card-problem">${p.problem}</p>
+        <button class="card-expand" onclick="toggleCard(this)">View details →</button>
+        <div class="card-details">
+          <div class="detail-section">
+            <div class="detail-label">What I Did</div>
+            <ul class="detail-list">${actionItems}</ul>
+          </div>
+          <div class="detail-section">
+            <div class="detail-label">Outcome</div>
+            <p class="detail-text outcome">${p.outcome}</p>
+          </div>
+          <div class="detail-section">
+            <div class="detail-label">Tools Used</div>
+            <div class="card-tools">${toolTags}</div>
+          </div>
+          ${diagramHtml}
+          ${proofBtn}
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+
+  function toggleCard(btn) {
+    const details = btn.nextElementSibling;
+    const open = details.classList.toggle('open');
+    btn.textContent = open ? 'Hide details ↑' : 'View details →';
+  }
+
+  // ── FILTER ──
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.classList.toggle('hidden', f !== 'all' && card.dataset.filter !== f);
+      });
+    });
+  });
+</script>
+</body>
+</html>
